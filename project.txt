@@ -1,1 +1,2 @@
-Learning Git from main branch
+Learning Git - Main and Feature branches merged successfully
+
